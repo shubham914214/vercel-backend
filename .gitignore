@@ -1,0 +1,17 @@
+# Secrets and environment-specific configuration
+.env
+.env.*
+!.env.example
+
+
+# Dependencies and generated output
+node_modules/
+frontend/dist/
+frontend/dist-ssr/
+backend/uploads/
+*.log
+
+# Local/editor files
+.vscode/
+.idea/
+.DS_Store
